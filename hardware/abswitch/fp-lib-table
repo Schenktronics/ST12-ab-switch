@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "_NTSCustom") (type "KiCad") (uri "${KIPRJMOD}/../lib/_NTSCustom.pretty") (options "") (descr "Schenktronics custom footprints for this project"))
+)

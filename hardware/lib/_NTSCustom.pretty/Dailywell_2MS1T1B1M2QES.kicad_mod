@@ -1,0 +1,209 @@
+(footprint "Dailywell_2MS1T1B1M2QES"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4.11 0)
+		(layer "F.SilkS")
+		(uuid "fe088e06-4e22-4f6a-9184-cedea663d398")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "2MS1T1B1M2QES"
+		(at 0 4.11 0)
+		(layer "F.Fab")
+		(uuid "85636ae5-b27a-4427-b917-cf7ccd46c782")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "Dailywell_2M_series.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78945d0f-bc9c-4715-b61c-40fcaa9e9259")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Dailywell 2MS1T1B1M2QES SPDT ON-NONE-ON sub-miniature toggle, PC pins, 10-48 bushing at the origin. From datasheets/Dailywell_2M_series.pdf: three pins in one row at 2.54 mm pitch, 1.09 mm holes (drilled 1.1), body 8.13 x 5.08 mm. The lever moves along the row (x); pin 1 at -x as on the 1M footprint it replaces."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5353dc39-c325-4bd2-b068-0db754648fea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.185 -2.660)
+		(end 4.185 -2.660)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fb53d93a-c2c1-44f1-87fd-18394e7ea5a8")
+	)
+	(fp_line
+		(start 4.185 -2.660)
+		(end 4.185 2.660)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b68282ad-fe81-42c6-aa5e-1e41ff056445")
+	)
+	(fp_line
+		(start 4.185 2.660)
+		(end -4.185 2.660)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a7f3fec3-12fc-4356-98d5-e6bb92318e4e")
+	)
+	(fp_line
+		(start -4.185 2.660)
+		(end -4.185 -2.660)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6a077119-dd1f-465a-8dbc-0731ccf5e99d")
+	)
+	(fp_line
+		(start -4.065 -2.540)
+		(end 4.065 -2.540)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ca75eee4-da39-4ca2-9de3-a73918ea330a")
+	)
+	(fp_line
+		(start 4.065 -2.540)
+		(end 4.065 2.540)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "71e4d249-bab2-4d4b-8c15-42de8389af6a")
+	)
+	(fp_line
+		(start 4.065 2.540)
+		(end -4.065 2.540)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3f705a84-07ec-472a-9fdf-a5b95a4e7cd2")
+	)
+	(fp_line
+		(start -4.065 2.540)
+		(end -4.065 -2.540)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e075b903-f6d1-493d-bc70-04d4d3d32845")
+	)
+	(fp_line
+		(start -4.565 -3.040)
+		(end 4.565 -3.040)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "586dc723-f6ee-4f2a-99b9-151434d0b0ef")
+	)
+	(fp_line
+		(start 4.565 -3.040)
+		(end 4.565 3.040)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0f2dc49c-428a-41ca-bd08-c7aa0fa31a67")
+	)
+	(fp_line
+		(start 4.565 3.040)
+		(end -4.565 3.040)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "862a0f08-3be1-4e2c-a755-5342561ca8f9")
+	)
+	(fp_line
+		(start -4.565 3.040)
+		(end -4.565 -3.040)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "dfb4f2da-0470-41f1-87eb-75872f086473")
+	)
+	(fp_circle
+		(center -4.965 0.000)
+		(end -4.665 0.000)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "f52e0ac2-c036-4b28-9241-99183555fe9f")
+	)
+	(pad "1" thru_hole rect
+		(at -2.540 0.000)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "21ab3115-442d-498b-ad4b-7e65f1f565ea")
+	)
+	(pad "2" thru_hole circle
+		(at 0.000 0.000)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4f0d8427-9800-48d4-ac33-20ca21936784")
+	)
+	(pad "3" thru_hole circle
+		(at 2.540 0.000)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2d0fd4d3-5f21-4026-ac64-d0e19f7df7a4")
+	)
+)

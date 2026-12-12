@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Gerbers, drill files, and panel DXFs are entirely regenerable from the
+# KiCad PCB files in hardware/, so not committed.
+manufacturing/
+
+# KiCad local files (per-user state, autosave history, backups, lock files)
+*.kicad_prl
+*.lck
+.history/
+_restore_backup_*/
+fp-info-cache
+*-backups/
+_autosave-*
+*.bak
+*.bck
+rescue-backup/
+*erc*.json
+
+# Python and Node
+__pycache__/
+node_modules/

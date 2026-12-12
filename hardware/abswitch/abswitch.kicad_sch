@@ -1,0 +1,107 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "13d5da39-722c-5e9b-bb70-5f12749c4c14")
+	(paper "A4")
+	(title_block
+		(title "ST-12 A/B Switch: block diagram")
+		(date "2026-11-17")
+		(rev "1.0")
+		(company "Schenktronics")
+	)
+	(lib_symbols)
+	(text
+		"ST-12 A/B Switch"
+		(exclude_from_sim no)
+		(at 20.32 15.24 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "0af26f0d-1a21-5799-a74d-d511e82b745b")
+	)
+	(text
+		"Generated from tools/circuit.py by tools/gen_kicad.py."
+		(exclude_from_sim no)
+		(at 20.32 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c0fe21d5-6b97-5584-ae10-59317080eaee")
+	)
+	(text
+		"Two channels: COM, A and B jacks,\nSPDT toggle. Passive"
+		(exclude_from_sim no)
+		(at 21.82 47.72 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "4c0c9141-404d-5c7e-9b87-d060aee2f33a")
+	)
+	(sheet
+		(at 20.32 45.72)
+		(size 55.88 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 225 1)
+		)
+		(uuid "16486480-7a5a-5111-9838-3a95101266ae")
+		(property
+			"Sheetname"
+			"A/B switches"
+			(at 20.32 45.02 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"switch.kicad_sch"
+			(at 20.32 66.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path
+			"/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

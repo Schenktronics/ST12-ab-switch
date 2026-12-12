@@ -1,0 +1,12 @@
+{
+  "product": "ST-12 A/B Switch",
+  "pcbVersion": "v1.0",
+  "repo": "Schenktronics/ST12-ab-switch",
+  "branch": "main",
+  "docsDir": "../docs",
+  "outDir": "../docs/pdf",
+  "documents": [
+    { "src": "manual.md", "out": "ST-12_AB_Switch_User_Manual.pdf", "title": "User Manual" },
+    { "src": "assembly-guide.md", "out": "ST-12_AB_Switch_Assembly_Guide.pdf", "title": "Assembly Guide" }
+  ]
+}

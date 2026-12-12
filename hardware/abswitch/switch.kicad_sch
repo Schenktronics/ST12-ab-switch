@@ -1,0 +1,2654 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "13396a21-73c9-5f1c-8ef6-1023adb310bd")
+	(paper "A4")
+	(title_block
+		(title "A/B switches")
+		(date "2026-11-17")
+		(rev "1.0")
+		(company "Schenktronics")
+	)
+	(lib_symbols
+		(symbol
+			"Connector_Audio:AudioJack2_SwitchT"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property
+				"Reference"
+				"J"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"AudioJack2_SwitchT"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Footprint"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Datasheet"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Description"
+				"Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"ki_keywords"
+				"audio jack receptacle mono headphones phone TS connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"ki_fp_filters"
+				"Jack*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"AudioJack2_SwitchT_0_1"
+				(rectangle
+					(start -2.54 0)
+					(end -3.81 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0.635 -0.635)
+						(xy 1.27 0)
+						(xy 2.54 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 -0.254)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.54 3.81)
+					(end -2.54 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54)
+						(xy -0.635 2.54)
+						(xy -0.635 0)
+						(xy -1.27 -0.635)
+						(xy -1.905 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54)
+						(xy 1.778 -2.54)
+						(xy 1.778 -0.254)
+						(xy 1.524 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol
+				"AudioJack2_SwitchT_1_1"
+				(pin
+					passive
+					line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name
+						""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin
+					passive
+					line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name
+						""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"T"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin
+					passive
+					line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name
+						""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"TN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol
+			"power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property
+				"Reference"
+				"#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Footprint"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Datasheet"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Description"
+				"Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"ki_keywords"
+				"global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol
+				"GND_1_1"
+				(pin
+					power_in
+					line
+					(at 0 0 270)
+					(length 0)
+					(name
+						""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol
+			"Switch:SW_SPDT"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property
+				"Reference"
+				"SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"SW_SPDT"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Footprint"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Datasheet"
+				""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Description"
+				"Switch, single pole double throw"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"ki_keywords"
+				"switch single-pole double-throw spdt ON-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"SW_SPDT_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254)
+						(xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol
+				"SW_SPDT_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin
+					passive
+					line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name
+						"A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin
+					passive
+					line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name
+						"B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin
+					passive
+					line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name
+						"C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol
+			"power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property
+				"Reference"
+				"#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Footprint"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Datasheet"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Description"
+				"Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"ki_keywords"
+				"flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"PWR_FLAG_0_0"
+				(pin
+					power_out
+					line
+					(at 0 0 90)
+					(length 0)
+					(name
+						""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol
+				"PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+						(xy -1.016 1.905)
+						(xy 0 2.54)
+						(xy 1.016 1.905)
+						(xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(no_connect
+		(at 35.56 78.74)
+		(uuid "9e61250d-cb47-5f84-b04d-2e5b8c6915d7")
+	)
+	(no_connect
+		(at 121.92 48.26)
+		(uuid "0c0b444c-c418-54c6-b570-e4e07db752a1")
+	)
+	(no_connect
+		(at 121.92 109.22)
+		(uuid "56f90985-a3a5-50fb-94d8-502646e9aaf4")
+	)
+	(no_connect
+		(at 254 48.26)
+		(uuid "5c37792e-98c1-510f-9ef8-065be177830f")
+	)
+	(no_connect
+		(at 254 109.22)
+		(uuid "f46f47fe-dbb8-5b07-81a1-1ec92cd8bd0e")
+	)
+	(wire
+		(pts
+			(xy 35.56 81.28)
+			(xy 63.5 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24735bff-46f4-5819-bfa3-b990eed84aa9")
+	)
+	(wire
+		(pts
+			(xy 35.56 83.82)
+			(xy 38.1 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f676d2a-5896-56dd-a974-740efca0aa73")
+	)
+	(wire
+		(pts
+			(xy 38.1 83.82)
+			(xy 38.1 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2671402-078a-5bb1-a4cd-0a692a4fd8b2")
+	)
+	(wire
+		(pts
+			(xy 63.5 81.28)
+			(xy 76.2 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a9f67bf-2c73-5bcc-af7b-4dbc822bb791")
+	)
+	(wire
+		(pts
+			(xy 86.36 78.74)
+			(xy 93.98 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a1e735c-1f9d-5b02-9717-fde811fa0bfa")
+	)
+	(wire
+		(pts
+			(xy 86.36 83.82)
+			(xy 93.98 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a16be8e-c821-5c49-a9f3-7a6a4c2be0e2")
+	)
+	(wire
+		(pts
+			(xy 93.98 50.8)
+			(xy 96.52 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8c2fa59-9faf-5004-9edd-d43c4e3a0cad")
+	)
+	(wire
+		(pts
+			(xy 93.98 78.74)
+			(xy 93.98 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a48e014f-e1f4-5920-bd89-e1eb9d5c8748")
+	)
+	(wire
+		(pts
+			(xy 93.98 83.82)
+			(xy 93.98 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c69b7aa-ca0e-5ede-9b3e-50cb054ace59")
+	)
+	(wire
+		(pts
+			(xy 93.98 111.76)
+			(xy 96.52 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bcbc55d-9288-5422-82ab-d3705877ee75")
+	)
+	(wire
+		(pts
+			(xy 96.52 50.8)
+			(xy 121.92 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f56a3fd-d0b1-5272-9d9b-e89ffa4215db")
+	)
+	(wire
+		(pts
+			(xy 96.52 111.76)
+			(xy 121.92 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2471b65d-eb6e-5e0d-b1c0-3d82f91e7e2b")
+	)
+	(wire
+		(pts
+			(xy 119.38 53.34)
+			(xy 119.38 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "578f45c9-5aee-5b5c-acc6-93b69e99601c")
+	)
+	(wire
+		(pts
+			(xy 119.38 114.3)
+			(xy 119.38 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "229c8164-e9e0-5a95-809a-a50eec016287")
+	)
+	(wire
+		(pts
+			(xy 121.92 53.34)
+			(xy 119.38 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9c2a960-d9df-59f6-b5c9-68cd19e1d1a4")
+	)
+	(wire
+		(pts
+			(xy 121.92 114.3)
+			(xy 119.38 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd5500d6-59bc-5cbb-adce-509c02e03068")
+	)
+	(wire
+		(pts
+			(xy 167.64 78.74)
+			(xy 172.72 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "630f9d35-a7b1-5c46-b5a1-654e4fa1967a")
+	)
+	(wire
+		(pts
+			(xy 167.64 81.28)
+			(xy 195.58 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dd2d24e-f4a0-513a-bebf-948f7c9f0da8")
+	)
+	(wire
+		(pts
+			(xy 167.64 83.82)
+			(xy 170.18 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e98673ac-ec32-5dc8-8d64-fe5bd6bde94f")
+	)
+	(wire
+		(pts
+			(xy 170.18 83.82)
+			(xy 170.18 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "084f727c-c34d-5389-91ac-8844c99220f2")
+	)
+	(wire
+		(pts
+			(xy 195.58 81.28)
+			(xy 208.28 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc4e0d8b-55a0-5354-9995-d5ad2ec2b066")
+	)
+	(wire
+		(pts
+			(xy 218.44 78.74)
+			(xy 226.06 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "006f3834-328b-5df0-a5a0-c13464fd5e21")
+	)
+	(wire
+		(pts
+			(xy 218.44 83.82)
+			(xy 226.06 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87d9e13d-cbb0-5e9f-93df-c198fdfceb45")
+	)
+	(wire
+		(pts
+			(xy 226.06 50.8)
+			(xy 228.6 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbedfe13-1923-53ee-b09c-38275f9bde0a")
+	)
+	(wire
+		(pts
+			(xy 226.06 78.74)
+			(xy 226.06 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25f7ad15-458d-5999-a1c8-3f0b7c62eaa3")
+	)
+	(wire
+		(pts
+			(xy 226.06 83.82)
+			(xy 226.06 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cadadae0-a322-5f7d-86d1-124d7732139e")
+	)
+	(wire
+		(pts
+			(xy 226.06 111.76)
+			(xy 228.6 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b91dc7d6-bd3b-58ed-8a73-0d5248d06bf3")
+	)
+	(wire
+		(pts
+			(xy 228.6 50.8)
+			(xy 254 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a779fb1-4636-5e06-906a-709860f0a2d1")
+	)
+	(wire
+		(pts
+			(xy 228.6 111.76)
+			(xy 254 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1fbae65-e11b-56f1-921c-d0b233d9390e")
+	)
+	(wire
+		(pts
+			(xy 251.46 53.34)
+			(xy 251.46 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d540eb09-cf38-5aae-8dbe-5121db3f7ae2")
+	)
+	(wire
+		(pts
+			(xy 251.46 114.3)
+			(xy 251.46 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4eba3fb-1b5e-5bea-aec4-be5f0d63d29d")
+	)
+	(wire
+		(pts
+			(xy 254 53.34)
+			(xy 251.46 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8ff3835-54ae-5a20-9451-cdae802639a7")
+	)
+	(wire
+		(pts
+			(xy 254 114.3)
+			(xy 251.46 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0c5edd2-e7ed-5bcd-9b01-b34a8e56601f")
+	)
+	(label
+		"COM1"
+		(at 63.5 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ac144ca2-4631-587b-bbb9-3c5225ed6cb8")
+	)
+	(label
+		"A1"
+		(at 96.52 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbb0f310-823b-5c4c-b1d1-46af450d6688")
+	)
+	(label
+		"B1"
+		(at 96.52 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f3192a4-ecff-53b2-a88a-3e52b451c9f8")
+	)
+	(label
+		"COM1"
+		(at 172.72 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4a4ba7c-1708-5895-a659-92312af0b36e")
+	)
+	(label
+		"COM2"
+		(at 195.58 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "889c2a5c-4fdb-531f-80ea-fdafd43f68cc")
+	)
+	(label
+		"A2"
+		(at 228.6 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1f2868b3-0ddc-587d-9737-03efcb87553c")
+	)
+	(label
+		"B2"
+		(at 228.6 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e767eb2b-eaf5-54d6-a35d-b572187261b8")
+	)
+	(text
+		"A/B switches"
+		(exclude_from_sim no)
+		(at 15.24 15.24 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "873656dc-0785-5663-9bd6-a7f5573e5678")
+	)
+	(text
+		"Passive, no power. Two channels, COM 2 normalled to COM 1. Each toggle connects COM to A (lever up) or to B (lever down).\nA mechanical switch passes signal both ways: COM is the input in 1-in-2-out use, the output in A/B use."
+		(exclude_from_sim no)
+		(at 15.24 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ebacb03f-60b9-50e7-8140-0705fab2fa76")
+	)
+	(text
+		"Channel 1"
+		(exclude_from_sim no)
+		(at 20.32 38.1 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "5403e91d-4cb9-5fce-ae14-835c87fc1be4")
+	)
+	(text
+		"Channel 2"
+		(exclude_from_sim no)
+		(at 152.4 38.1 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "b07cafcc-e6bf-5227-a3bc-d3d930e33a73")
+	)
+	(text
+		"Notes"
+		(exclude_from_sim no)
+		(at 15.24 142.24 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "9157d776-7877-56d8-83d8-31d2cbb64095")
+	)
+	(text
+		"SW201, SW202 contacts (datasheets/Dailywell_2M_series.pdf): POS 3 makes 2-1, POS 1 makes 2-3, and the lever\nleans toward pin 1 in POS 1. Pin 1 sits at the bottom of the panel: lever up = A, lever down = B.\n2MS3 (ON-OFF-ON) fits the same holes; its centre position disconnects COM from both (a mute).\nNo pulldown resistors: a disconnected jack floats, and the destination's own input resistor holds it at 0 V.\nCOM 2 is normalled to COM 1: with nothing patched into COM 2, one source on COM 1 feeds both toggles.\nThe other jack normals (TN) are unused: grounded, they would short a source sent to an unpatched A or B.\nNo power header. The sleeves are bonded here, so the return current runs from cable to cable."
+		(exclude_from_sim no)
+		(at 15.24 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "9ddd078d-fcc5-588b-9d29-7a537a8aaff5")
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack2_SwitchT")
+		(at 30.48 81.28 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "512722ac-4e38-5454-a155-f9de1af85d6f")
+		(property
+			"Reference"
+			"J201"
+			(at 30.48 74.676 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"COM 1"
+			(at 30.48 87.884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"_NTSFootprints:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CenterHole_OvalPads"
+			(at 30.48 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 30.48 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"MPN"
+			"WQP-PJ398SM"
+			(at 30.48 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Panel"
+			"COM 1"
+			(at 30.48 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"S"
+			(uuid "349612a1-3407-5432-b94f-3df7c73a5f16")
+		)
+		(pin
+			"T"
+			(uuid "d49ef892-45cc-56fd-94f7-df8f787d6ecd")
+		)
+		(pin
+			"TN"
+			(uuid "eba45f26-cc5e-5dbc-8833-db0c415e8685")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "J201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "64647b6d-f02f-5f5e-9220-aa3793f71553")
+		(property
+			"Reference"
+			"#PWRSW01"
+			(at 38.1 90.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 38.1 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 38.1 86.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 38.1 86.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"1"
+			(uuid "c280d403-f60d-55ae-8285-7a6260819944")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "#PWRSW01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 81.28 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5e6322d5-6415-528a-ac8b-30039e99c2fd")
+		(property
+			"Reference"
+			"SW201"
+			(at 81.28 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"2MS1T1B1M2QES"
+			(at 81.28 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"_NTSCustom:Dailywell_2MS1T1B1M2QES"
+			(at 81.28 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 81.28 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"MPN"
+			"2MS1T1B1M2QES"
+			(at 81.28 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Panel"
+			"A / B 1"
+			(at 81.28 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"1"
+			(uuid "2da6b7e6-73fa-590c-9d24-2950ffd8921a")
+		)
+		(pin
+			"2"
+			(uuid "87952248-3d69-52b5-a002-75f34d8e8c6d")
+		)
+		(pin
+			"3"
+			(uuid "0e82bf32-f76d-5998-847a-bb2cbc2ee2ef")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "SW201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack2_SwitchT")
+		(at 127 50.8 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6ad58019-63bb-55d8-a559-700847cf620d")
+		(property
+			"Reference"
+			"J202"
+			(at 127 44.196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"A 1"
+			(at 127 57.404 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"_NTSFootprints:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CenterHole_OvalPads"
+			(at 127 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 127 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"MPN"
+			"WQP-PJ398SM"
+			(at 127 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Panel"
+			"A 1"
+			(at 127 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"S"
+			(uuid "e903312c-4e22-5e7b-98f3-13f29639c5bf")
+		)
+		(pin
+			"T"
+			(uuid "0eeb21f8-af23-5a48-8f02-c456a2c352d4")
+		)
+		(pin
+			"TN"
+			(uuid "6a8601eb-06ed-59b6-8201-a83ee3d20b9f")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "J202")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 119.38 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3b533668-56d3-52a0-9577-b3a828ffb34b")
+		(property
+			"Reference"
+			"#PWRSW02"
+			(at 119.38 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 119.38 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 119.38 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"1"
+			(uuid "cbe2f7c1-9bf3-51eb-9e5f-b8297932ae4a")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "#PWRSW02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack2_SwitchT")
+		(at 127 111.76 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7a6504d7-8718-56b7-92cd-ba1489554607")
+		(property
+			"Reference"
+			"J203"
+			(at 127 105.156 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"B 1"
+			(at 127 118.364 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"_NTSFootprints:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CenterHole_OvalPads"
+			(at 127 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 127 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"MPN"
+			"WQP-PJ398SM"
+			(at 127 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Panel"
+			"B 1"
+			(at 127 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"S"
+			(uuid "e7b7068f-acd8-5be0-9400-86192717a709")
+		)
+		(pin
+			"T"
+			(uuid "ca24218a-a069-5154-9ed9-c69f88e50c38")
+		)
+		(pin
+			"TN"
+			(uuid "0d1e7dde-ad05-5267-b64d-651c0d1a622e")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "J203")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 119.38 116.84 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "c47e05cc-04fd-554a-b52d-4d33b99642fc")
+		(property
+			"Reference"
+			"#PWRSW03"
+			(at 119.38 120.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 119.38 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 119.38 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 119.38 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"1"
+			(uuid "986a5c75-52dd-5315-a384-01fd1d541e10")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "#PWRSW03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack2_SwitchT")
+		(at 162.56 81.28 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9b93fedf-0fe5-5e2d-951a-1cfc87156b76")
+		(property
+			"Reference"
+			"J204"
+			(at 162.56 74.676 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"COM 2"
+			(at 162.56 87.884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"_NTSFootprints:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CenterHole_OvalPads"
+			(at 162.56 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 162.56 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"MPN"
+			"WQP-PJ398SM"
+			(at 162.56 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Panel"
+			"COM 2"
+			(at 162.56 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"S"
+			(uuid "8c6622a9-028b-5a76-bfa2-a8242386769a")
+		)
+		(pin
+			"T"
+			(uuid "77c1f22d-53ce-5faf-a5c6-233fcbc0a2d7")
+		)
+		(pin
+			"TN"
+			(uuid "6b077975-db2d-55bf-aef2-5d765099b010")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "J204")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 170.18 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "414b7df5-819a-5da6-819d-3d4812b198c3")
+		(property
+			"Reference"
+			"#PWRSW04"
+			(at 170.18 90.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 170.18 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 170.18 86.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 170.18 86.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"1"
+			(uuid "904693c7-00ea-50ba-b8aa-c80ca8fc1361")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "#PWRSW04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 213.36 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "59553d62-a290-5bed-814c-ed2744653173")
+		(property
+			"Reference"
+			"SW202"
+			(at 213.36 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"2MS1T1B1M2QES"
+			(at 213.36 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"_NTSCustom:Dailywell_2MS1T1B1M2QES"
+			(at 213.36 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 213.36 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"MPN"
+			"2MS1T1B1M2QES"
+			(at 213.36 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Panel"
+			"A / B 2"
+			(at 213.36 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"1"
+			(uuid "412d9c36-a0e2-5f1a-b526-279452f9b59a")
+		)
+		(pin
+			"2"
+			(uuid "344f2326-7717-5e5c-a04a-c16af99d0d21")
+		)
+		(pin
+			"3"
+			(uuid "46f52d25-7c34-51d1-b4ed-170e848b9946")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "SW202")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack2_SwitchT")
+		(at 259.08 50.8 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ec8c739f-a8af-534e-bf28-e533ed5896d7")
+		(property
+			"Reference"
+			"J205"
+			(at 259.08 44.196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"A 2"
+			(at 259.08 57.404 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"_NTSFootprints:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CenterHole_OvalPads"
+			(at 259.08 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 259.08 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"MPN"
+			"WQP-PJ398SM"
+			(at 259.08 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Panel"
+			"A 2"
+			(at 259.08 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"S"
+			(uuid "f3356e30-3511-5fdb-8584-64e1ef9f5c0c")
+		)
+		(pin
+			"T"
+			(uuid "fd8053bc-c9e8-5ab2-a61e-1e50ee28cad2")
+		)
+		(pin
+			"TN"
+			(uuid "86d97c15-cf6f-5aa5-89bc-b32d9c09aff8")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "J205")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 251.46 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "e44ef2b8-c97f-53a2-b667-ce1f7904d8c9")
+		(property
+			"Reference"
+			"#PWRSW05"
+			(at 251.46 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 251.46 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 251.46 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 251.46 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"1"
+			(uuid "6d619d40-a958-5353-bf90-091929075c15")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "#PWRSW05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack2_SwitchT")
+		(at 259.08 111.76 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "41879899-766a-53d9-82de-c8e1688a2d17")
+		(property
+			"Reference"
+			"J206"
+			(at 259.08 105.156 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"B 2"
+			(at 259.08 118.364 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"_NTSFootprints:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CenterHole_OvalPads"
+			(at 259.08 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 259.08 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"MPN"
+			"WQP-PJ398SM"
+			(at 259.08 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Panel"
+			"B 2"
+			(at 259.08 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"S"
+			(uuid "3547eb6f-d2e1-5b5d-b0e3-0b681f07c9b5")
+		)
+		(pin
+			"T"
+			(uuid "ce72d337-bac4-5d97-a552-c54ceadde493")
+		)
+		(pin
+			"TN"
+			(uuid "3807973e-aeb4-5ac0-bf04-b3806c8241a3")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "J206")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 251.46 116.84 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "72356d3c-4384-509e-808b-b8a00a91b9a0")
+		(property
+			"Reference"
+			"#PWRSW06"
+			(at 251.46 120.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 251.46 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 251.46 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 251.46 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"1"
+			(uuid "2955e206-6a53-5f15-b9fc-d7265ff9c372")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "#PWRSW06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 12.7 -10.16 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "6b6a4fa9-cc21-571e-8a40-fd9413182827")
+		(property
+			"Reference"
+			"#FLGSW07"
+			(at 12.7 -6.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"PWR_FLAG"
+			(at 12.7 -13.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.7 -10.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 12.7 -10.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"1"
+			(uuid "a1d11770-7c33-5627-82c9-bdd224a7caad")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "#FLGSW07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 12.7 -10.16 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "e47e066e-3452-5671-8a25-b27c914194f1")
+		(property
+			"Reference"
+			"#PWRSW08"
+			(at 12.7 -6.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 12.7 -6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.7 -10.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Datasheet"
+			"~"
+			(at 12.7 -10.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin
+			"1"
+			(uuid "80b62f0f-440c-56de-97ad-2eac90922bdc")
+		)
+		(instances
+			(project
+				"abswitch"
+				(path
+					"/13d5da39-722c-5e9b-bb70-5f12749c4c14/16486480-7a5a-5111-9838-3a95101266ae"
+					(reference "#PWRSW08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
