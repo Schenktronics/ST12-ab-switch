@@ -58,6 +58,19 @@ The `.github/` folder holds the automation that builds the PDFs. You can ignore 
 
 The [BOM](docs/BOM.md) lists every part. The board takes PCB mount PJ398SM-style jacks only. Each toggle switch needs two nuts: one goes under the faceplate as a spacer, and one on top. The BOM says what an equivalent switch has to match.
 
+## Solder jig (optional)
+
+[`hardware/jig/ST-12_Solder_Jig.stl`](hardware/jig/ST-12_Solder_Jig.stl) is a 3D-printable jig (27 x 107 x 21 mm) that holds the six jacks and the two switches square and centered while you solder them. It replaces the faceplate as the alignment guide, so all eight parts can be soldered in one go.
+
+1. Print it in PLA, pockets facing up. It needs no supports.
+2. Take the nuts off the jacks, and both nuts and the lockwasher off each switch. With the jig, the switches go in with no nut on them.
+3. Fit the jacks and the switches into the front of the PCB, the side with the part outlines, as in the [Assembly Guide](docs/assembly-guide.md). Don't solder anything yet.
+4. Lower the jig over the parts, pockets down, with the end engraved "J202" over J202. Wiggle it until every jack and switch seats into its pocket. The pocket mouths are chamfered to guide the parts in, and the switch pockets leave room for the lever in either position.
+5. Turn the whole stack over so the jig sits on the bench and the back of the PCB (printed "ST-12 v1.0") faces up. Solder all 24 joints. The board sits 4 mm above the jig, so the plastic stays well clear of the iron.
+6. Lift the board out of the jig. Screw one nut onto each switch, all the way down until it stops, as in step 1 of the [Assembly Guide](docs/assembly-guide.md). Then fit the faceplate as in its step 2, and go on to step 4, Test.
+
+The pockets are a close fit around the threads. If your printer makes holes small and the threads won't drop in, try a slightly larger horizontal-expansion or hole-compensation setting in your slicer.
+
 ## License
 
 This hardware design and its documentation are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). See [LICENSE](LICENSE).
