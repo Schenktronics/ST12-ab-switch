@@ -3,6 +3,8 @@
   "pcbVersion": "v1.0",
   "repo": "Schenktronics/ST12-ab-switch",
   "branch": "main",
+  "qrUrl": "https://schenktronics.com/docs/st-12/",
+  "officialUrl": "schenktronics.com/docs/st-12",
   "docsDir": "../docs",
   "outDir": "../docs/pdf",
   "documents": [

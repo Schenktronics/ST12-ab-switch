@@ -79,4 +79,5 @@ The Schenktronics name and logo are trademarks of Schenktronics LLC and are not 
 
 ## Links
 
+- Docs page: <https://schenktronics.com/docs/st-12/>
 - Website: <https://schenktronics.com>
