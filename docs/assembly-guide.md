@@ -13,7 +13,7 @@ Check your kit against this list before you start (full details in the [BOM](BOM
 - [ ] 1 x main PCB
 - [ ] 1 x faceplate
 - [ ] 6 x 3.5 mm jacks with nuts
-- [ ] 2 x toggle switches, each with two nuts and a lockwasher (the lockwasher is optional)
+- [ ] 2 x toggle switches, each with two nuts and a lockwasher
 
 ### Tools
 
@@ -57,7 +57,7 @@ You only need the basics for this kit:
 1. Lower the faceplate over the jacks and switches. The "A/B" label goes at the top, next to J202.
 2. Rubber bands or small spring clips can be helpful to hold the faceplate and the board together while you work.
 3. Put the nuts back on the jacks and hand-tighten them for now.
-4. Put the second nut on each switch, on top of the faceplate, and hand-tighten it. The faceplate is now held between each switch's two nuts. The lockwasher is optional: if you want to use it, it goes on top of the faceplate, under this nut.
+4. Put the lockwasher on each switch, on top of the faceplate. It's slightly dished, put it on with the cupped side facing the panel. Then put the second nut on top of it and hand-tighten it. The faceplate is now held between the nut underneath and the lockwasher and nut on top.
 5. Use a small pair of pliers to rotate the jack bodies as necessary to align them squarely with each other. This step is optional, but a nice touch.
 6. Check that both levers stand straight and flip freely.
 
