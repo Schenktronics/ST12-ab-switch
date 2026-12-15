@@ -79,5 +79,7 @@ The Schenktronics name and logo are trademarks of Schenktronics LLC and are not 
 
 ## Links
 
+- Shop: <https://schenktronics.com/product/st-12/>
 - Docs page: <https://schenktronics.com/docs/st-12/>
+- ModularGrid: <https://modulargrid.net/e/schenktronics-st-12-a-b-switch>
 - Website: <https://schenktronics.com>
