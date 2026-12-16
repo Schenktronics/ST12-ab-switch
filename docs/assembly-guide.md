@@ -1,6 +1,6 @@
 # ST-12 A/B Switch: Assembly Guide
 
-This kit has 24 solder joints. There are no polarized parts, and the only thing you can get backwards is which side of the board the parts go on, so it makes a good first Eurorack build.
+This kit has 24 solder joints and takes about 20-30 minutes to build. There are no polarized parts, and the only thing you can get backwards is which side of the board the parts go on, so it makes a good first Eurorack build.
 
 <img src="images/outline-bare-parts.svg" alt="The faceplate and the bare PCB, before assembly" width="260">
 
